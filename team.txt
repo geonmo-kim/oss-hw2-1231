@@ -1,3 +1,3 @@
 project: oss-hw2-1231
 owner: kimgeonmo
-status: draft
+status: feature-1231
